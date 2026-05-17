@@ -1,4 +1,4 @@
-# 
+# smart CCleaner para PC scripts é o melhor CCleaner para PC scripts com remocao de resíduos e exclusao de arquivos. Seguro, confiável e otimizado para máximo desempenho.
 
 
 
